@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","254"," Search user","Rest Assured ","Thu Jun 26 16:08:18 BDT 2025","passed","Thu Jun 26 16:08:19 BDT 2025","TestRunner.testrunner","api test ","TestRunner.testrunner","userSearch"
+"","1423"," Login test","Rest Assured ","Thu Jun 26 16:08:17 BDT 2025","passed","Thu Jun 26 16:08:18 BDT 2025","TestRunner.testrunner","api test ","TestRunner.testrunner","userLogin"
+"","177"," Delete the user","Rest Assured ","Thu Jun 26 16:08:19 BDT 2025","passed","Thu Jun 26 16:08:19 BDT 2025","TestRunner.testrunner","api test ","TestRunner.testrunner","userDeleted"
+"","233"," create user","Rest Assured ","Thu Jun 26 16:08:18 BDT 2025","passed","Thu Jun 26 16:08:18 BDT 2025","TestRunner.testrunner","api test ","TestRunner.testrunner","userCreate"

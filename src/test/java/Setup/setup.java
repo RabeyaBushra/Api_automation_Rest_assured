@@ -1,0 +1,30 @@
+package Setup;
+
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.BeforeTest;
+
+import java.io.FileInputStream;
+
+
+import java.io.IOException;
+import java.util.Properties;
+
+public class setup {
+    public  Properties prop;
+    @BeforeTest
+    public void setUp() throws IOException {
+        prop=new Properties();
+        FileInputStream fs=new FileInputStream(".\\src\\test\\resources\\config.properties");
+        prop.load(fs);
+
+
+    }
+    @BeforeMethod
+    public void refresh() throws IOException {
+        prop=new Properties();
+        FileInputStream fs=new FileInputStream(".\\src\\test\\resources\\config.properties");
+        prop.load(fs);
+
+
+    }
+}
